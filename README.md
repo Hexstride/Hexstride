@@ -1,6 +1,6 @@
-# Hi, I'm dumpser
+# Selected projects
 
-I work on C++ games, mobile interfaces and network simulations. Here are three ways to explore my code and lab files.
+Games built with SFML, a React Native prototype and 15 Cisco Packet Tracer labs.
 
 ## C++ · SFML
 
